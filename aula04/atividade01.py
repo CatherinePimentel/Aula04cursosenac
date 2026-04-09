@@ -6,7 +6,3 @@ if compra > 250:
 
 else :
     print(f'Sem desconto. Valor a pagar {compra}')
-
-
-
- 

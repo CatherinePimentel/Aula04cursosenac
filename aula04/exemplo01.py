@@ -27,10 +27,35 @@ if usuario == "admin" and senha == "1234":
 else :
         print('Usuário ou senha incorreto')
 
+ # Exemplo IFS
+        
+nota = 10
+if nota >= 9:
+    print('A')
+elif nota >= 7:
+    print('B')
+elif nota >= 5:
+    print('C')
+elif nota >= 3:
+    print('D')
+else:
+    print('E')
 
 
- 
 
+# IFS aninhados 
+nota = float(input('Insira a nota:'))
+frequencia = float(input('Insira a frequência:'))
+
+if nota >= 7:
+     # Aprovado por nota, mas precisa checar a frequência
+     if frequencia >= 75:
+          print('Aluno aprovado por Nota e Frequência:')
+     else:
+       print('Reprovado por frequência baixa:')
+else:
+     print('Reprovado por nota baixa:')
+    
 
 
 

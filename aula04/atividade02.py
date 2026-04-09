@@ -8,12 +8,3 @@ if valor  > 250 and pagamento == ' à vista ' :
 
 else :
     print(f'Sem desconto. Valor a pagar {valor} ')
-    
-
-
-
-    
-
-
-
-
